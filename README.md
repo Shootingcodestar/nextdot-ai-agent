@@ -99,6 +99,3 @@ nextdot-ai-agent/
 ```
 
 ---
-
-> All classification, extraction, and reasoning is performed by the LLM.  
-> No hardcoded if/else logic is used for any of these tasks.

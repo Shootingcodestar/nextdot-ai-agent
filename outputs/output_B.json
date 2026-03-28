@@ -1,0 +1,20 @@
+{
+  "label": "Input_B",
+  "input_message": "hi I saw your AI tool on linkedin and I am curious how it works for small businesses? like do you guys offer any free trial or something? also can it work with whatsapp? just exploring options for now nothing urgent.",
+  "step_1_classification": {
+    "intent": "query",
+    "sentiment": "neutral"
+  },
+  "step_2_extraction": {
+    "customer_name": null,
+    "issue_type": "General issue",
+    "urgency_level": "Medium",
+    "recommended_action": "Investigate and follow up"
+  },
+  "step_3_reply": "",
+  "step_4_reasoning": "",
+  "metadata": {
+    "model": "mistralai/Mistral-7B-Instruct-v0.3",
+    "timestamp": "2026-03-28T10:04:24.639978Z"
+  }
+}

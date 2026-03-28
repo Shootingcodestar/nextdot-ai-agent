@@ -1,0 +1,20 @@
+{
+  "label": "Input_C",
+  "input_message": "Just wanted to say the onboarding session last Tuesday was really well done. Priya from your team was super helpful and patient. The tool is working great so far. Looking forward to the advanced features you mentioned. Keep it up!",
+  "step_1_classification": {
+    "intent": "query",
+    "sentiment": "neutral"
+  },
+  "step_2_extraction": {
+    "customer_name": null,
+    "issue_type": "General issue",
+    "urgency_level": "Medium",
+    "recommended_action": "Investigate and follow up"
+  },
+  "step_3_reply": "",
+  "step_4_reasoning": "",
+  "metadata": {
+    "model": "mistralai/Mistral-7B-Instruct-v0.3",
+    "timestamp": "2026-03-28T10:04:24.648359Z"
+  }
+}

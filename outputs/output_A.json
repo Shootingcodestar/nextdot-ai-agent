@@ -1,0 +1,20 @@
+{
+  "label": "Input_A",
+  "input_message": "i ordered the premium plan 3 weeks ago and STILL havent received any confirmation email or access. this is absolutely ridiculous. i paid Rs 4999 and nobody has responded to my 4 emails. if this isnt fixed today im disputing the charge with my bank. my name is Rohan Mehta and my order id is ORD-8821.",
+  "step_1_classification": {
+    "intent": "query",
+    "sentiment": "neutral"
+  },
+  "step_2_extraction": {
+    "customer_name": null,
+    "issue_type": "General issue",
+    "urgency_level": "Medium",
+    "recommended_action": "Investigate and follow up"
+  },
+  "step_3_reply": "",
+  "step_4_reasoning": "",
+  "metadata": {
+    "model": "mistralai/Mistral-7B-Instruct-v0.3",
+    "timestamp": "2026-03-28T10:04:24.632115Z"
+  }
+}
